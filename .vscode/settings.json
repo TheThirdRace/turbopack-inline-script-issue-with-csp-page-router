@@ -1,0 +1,18 @@
+{
+    "gitlens.defaultDateFormat": "YYYY-MM-DD HH:mm",
+	"gitlens.defaultDateShortFormat": "YYYY-MM-DD",
+	"gitlens.defaultTimeFormat": "HH:mm",
+	"gitlens.views.branches.branches.layout": "list",
+	"gitlens.views.scm.grouped.views": {
+		"commits": false,
+		"branches": false,
+		"remotes": false,
+		"stashes": false,
+		"tags": false,
+		"worktrees": false,
+		"contributors": false,
+		"repositories": false,
+		"searchAndCompare": false,
+		"launchpad": false
+	},
+}
